@@ -1,13 +1,10 @@
 # Users
-## 1.1 
-User can login/signin with different identities (admin, user).
+1.1 User can login/signin with different identities (admin, user).
 
-## 1.2 
-User can modify profile (avatar, name).
+1.2 User can modify profile (avatar, name).
 
 # Post
-## 2.1 
-Admin can post posts.
+2.1 Admin can post posts.
 
 2.2 Admin can delete posts.
 
